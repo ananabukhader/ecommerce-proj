@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="KASHOP_DAL/KASHOP_DAL.csproj" />
+  <Project Path="KASHOP_PL/KASHOP_PL.csproj" />
+  <Project Path="KASOP_BLL/KASOP_BLL.csproj" />
+</Solution>

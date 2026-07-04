@@ -1,0 +1,15 @@
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\bin\Debug\net9.0\KASHOP_DAL.deps.json
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\bin\Debug\net9.0\KASHOP_DAL.runtimeconfig.json
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\bin\Debug\net9.0\KASHOP_DAL.dll
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\bin\Debug\net9.0\KASHOP_DAL.pdb
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.csproj.AssemblyReference.cache
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.AssemblyInfoInputs.cache
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.AssemblyInfo.cs
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.csproj.CoreCompileInputs.cache
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.sourcelink.json
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.dll
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\refint\KASHOP_DAL.dll
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.pdb
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\KASHOP_DAL.genruntimeconfig.cache
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASHOP_DAL\obj\Debug\net9.0\ref\KASHOP_DAL.dll

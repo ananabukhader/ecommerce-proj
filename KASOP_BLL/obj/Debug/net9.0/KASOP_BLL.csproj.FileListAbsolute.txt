@@ -1,0 +1,16 @@
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\bin\Debug\net9.0\KASOP_BLL.deps.json
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\bin\Debug\net9.0\KASOP_BLL.dll
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\bin\Debug\net9.0\KASOP_BLL.pdb
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\bin\Debug\net9.0\KASHOP_DAL.dll
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\bin\Debug\net9.0\KASHOP_DAL.pdb
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.csproj.AssemblyReference.cache
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.AssemblyInfoInputs.cache
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.AssemblyInfo.cs
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.csproj.CoreCompileInputs.cache
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.sourcelink.json
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.csproj.Up2Date
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.dll
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\refint\KASOP_BLL.dll
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\KASOP_BLL.pdb
+C:\Users\Mr Computer\Desktop\asp\AP1\KASHOP\KASOP_BLL\obj\Debug\net9.0\ref\KASOP_BLL.dll

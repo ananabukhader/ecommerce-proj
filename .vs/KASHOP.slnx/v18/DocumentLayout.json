@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\resources\\sharedresources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\resources\\sharedresources.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\resources\\sharedresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\resources\\sharedresources.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_dal\\migrations\\20260703183907_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|solutionrelative:kashop_dal\\migrations\\20260703183907_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_dal\\kashop_dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|solutionrelative:kashop_dal\\kashop_dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\kashop_pl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\kashop_pl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_dal\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|solutionrelative:kashop_dal\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A7044B11-3F3B-96D5-49D5-E3C4CF0846B3}|KASHOP_PL\\KASHOP_PL.csproj|solutionrelative:kashop_pl\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B04430-65A3-9BB3-BC22-8395F26E2F81}|KASOP_BLL\\KASOP_BLL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kasop_bll\\kasop_bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{98B04430-65A3-9BB3-BC22-8395F26E2F81}|KASOP_BLL\\KASOP_BLL.csproj|solutionrelative:kasop_bll\\kasop_bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kashop_dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA647B2-A2EB-A20F-A296-388F298EA687}|KASHOP_DAL\\KASHOP_DAL.csproj|solutionrelative:kashop_dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B04430-65A3-9BB3-BC22-8395F26E2F81}|KASOP_BLL\\KASOP_BLL.csproj|c:\\users\\mr computer\\desktop\\asp\\ap1\\kashop\\kasop_bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B04430-65A3-9BB3-BC22-8395F26E2F81}|KASOP_BLL\\KASOP_BLL.csproj|solutionrelative:kasop_bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SharedResources.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Resources\\SharedResources.cs",
+              "RelativeDocumentMoniker": "KASHOP_PL\\Resources\\SharedResources.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Resources\\SharedResources.cs",
+              "RelativeToolTip": "KASHOP_PL\\Resources\\SharedResources.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-04T20:28:11.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SharedResources.resx",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Resources\\SharedResources.resx",
+              "RelativeDocumentMoniker": "KASHOP_PL\\Resources\\SharedResources.resx",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Resources\\SharedResources.resx",
+              "RelativeToolTip": "KASHOP_PL\\Resources\\SharedResources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-07-04T20:26:07.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Program.cs",
+              "RelativeDocumentMoniker": "KASHOP_PL\\Program.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Program.cs",
+              "RelativeToolTip": "KASHOP_PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T21:15:11.439Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "KASHOP_PL\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "KASHOP_PL\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T16:20:44.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "KASHOP_PL\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "KASHOP_PL\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T13:42:03.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "KASHOP_PL\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "KASHOP_PL\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T21:06:55.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260703183907_initial.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\Migrations\\20260703183907_initial.cs",
+              "RelativeDocumentMoniker": "KASHOP_DAL\\Migrations\\20260703183907_initial.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\Migrations\\20260703183907_initial.cs",
+              "RelativeToolTip": "KASHOP_DAL\\Migrations\\20260703183907_initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T18:39:07.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "KASHOP_PL.csproj",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\KASHOP_PL.csproj",
+              "RelativeDocumentMoniker": "KASHOP_PL\\KASHOP_PL.csproj",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\KASHOP_PL.csproj",
+              "RelativeToolTip": "KASHOP_PL\\KASHOP_PL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T20:29:06.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KASHOP_DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\KASHOP_DAL.csproj",
+              "RelativeDocumentMoniker": "KASHOP_DAL\\KASHOP_DAL.csproj",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\KASHOP_DAL.csproj",
+              "RelativeToolTip": "KASHOP_DAL\\KASHOP_DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-29T20:43:22.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\appsettings.json",
+              "RelativeDocumentMoniker": "KASHOP_PL\\appsettings.json",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_PL\\appsettings.json",
+              "RelativeToolTip": "KASHOP_PL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-03T16:10:52.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KASOP_BLL.csproj",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASOP_BLL\\KASOP_BLL.csproj",
+              "RelativeDocumentMoniker": "KASOP_BLL\\KASOP_BLL.csproj",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASOP_BLL\\KASOP_BLL.csproj",
+              "RelativeToolTip": "KASOP_BLL\\KASOP_BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-03T11:57:07.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "KASHOP_DAL\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\ApplicationDbContext.cs",
+              "RelativeToolTip": "KASHOP_DAL\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T20:58:47.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "KASHOP_DAL\\Class1.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASHOP_DAL\\Class1.cs",
+              "RelativeToolTip": "KASHOP_DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T20:26:50.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASOP_BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "KASOP_BLL\\Class1.cs",
+              "ToolTip": "C:\\Users\\Mr Computer\\Desktop\\asp\\AP1\\KASHOP\\KASOP_BLL\\Class1.cs",
+              "RelativeToolTip": "KASOP_BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T20:26:05.009Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
